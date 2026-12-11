@@ -8,10 +8,16 @@
 body{background:#0d0d12;color:#fff;font-family:sans-serif;margin:0;padding:16px}
 h1{text-align:center;color:#d4a017;font-size:32px}
 .social{display:block;border:3px solid #fff;border-radius:6px;padding:16px;margin:16px 0 24px;text-align:center;color:#fff;text-decoration:none;font-size:18px;background:#000}
-.card{display:flex;gap:14px;background:#1a1a24;padding:14px;margin:14px 0;border-radius:8px}
-.poster{width:110px;min-height:150px;background:#fff;color:#000;border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;text-align:center;font-size:14px}
-.details h2{margin:0 0 8px;font-size:18px;color:#ddd}
-.details p{margin:0;color:#ccc;line-height:1.8;font-size:14px}
+.card{display:flex;gap:14px;background:#1a1a24;padding:12px;margin:14px 0;border-radius:10px}
+.poster{width:100px;flex-shrink:0}
+.poster img{width:100%;height:auto;display:block;border-radius:8px}
+.ph{width:100px;aspect-ratio:2/3;background:#fff;color:#000;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:13px;text-align:center;flex-shrink:0}
+.details{flex:1;min-width:0}
+.details h2{margin:0 0 6px;font-size:18px;color:#ddd}
+.details h2 a{color:#fff;text-decoration:none}
+.meta{color:#d4a017;font-size:13px;margin:0 0 8px}
+.details p{margin:0;color:#ccc;line-height:1.7;font-size:13px}
+.more{display:inline-block;margin-top:10px;color:#d4a017;text-decoration:none;font-size:14px}
 </style>
 </head>
 <body>
@@ -21,25 +27,30 @@ h1{text-align:center;color:#d4a017;font-size:32px}
 <a class="social" href="https://www.facebook.com/profile.php?id=61565960784803" target="_blank" rel="noopener">تابعنا على صفحتنا في الفيسبوك 👍</a>
 
 <div class="card">
-<div class="poster"><img src="images/mentalist.jpg" alt="The Mentalist" style="width:100%;height:100%;object-fit:cover;border-radius:8px"></div>
+<div class="poster"><img src="images/mentalist.jpg" alt="The Mentalist"></div>
 <div class="details">
-<h2><a href="mentalist.html" style="color:#fff;text-decoration:none">The Mentalist</a></h2>
-<p>النوع : جريمة وغموض<br>الدولة : أمريكا<br>التقييم : ⭐ 8.2<br>عدد الحلقات : 7 مواسم و151 حلقة<br>القصة :<br>باتريك جين وسيط روحي مزيّف سابق، يستعمل ذكاءه وملاحظته لمساعدة الشرطة في حل الجرائم، وهو يطارد القاتل الذي قتل عائلته.</p></div>
-</div>
-
-<div class="card">
-<div class="poster">صورة الفيلم</div>
-<div class="details">
-<h2>اسم الفيلم او المسلسل</h2>
-<p>النوع + البلد + تقييم + عدد الحلقات و المواسم + القصة</p>
+<h2><a href="mentalist.html">The Mentalist</a></h2>
+<div class="meta">جريمة وغموض • أمريكا • ⭐ 8.2 • 7 مواسم</div>
+<p>وسيط روحي مزيّف سابق يساعد الشرطة في حل الجرائم بذكائه وملاحظته.</p>
+<a class="more" href="mentalist.html">عرض الحلقات ←</a>
 </div>
 </div>
 
 <div class="card">
-<div class="poster">صورة الفيلم</div>
+<div class="ph">صورة الفيلم</div>
 <div class="details">
 <h2>اسم الفيلم او المسلسل</h2>
-<p>النوع + البلد + تقييم + عدد الحلقات و المواسم + القصة</p>
+<div class="meta">النوع • البلد • التقييم • المواسم</div>
+<p>قصة مختصرة.</p>
+</div>
+</div>
+
+<div class="card">
+<div class="ph">صورة الفيلم</div>
+<div class="details">
+<h2>اسم الفيلم او المسلسل</h2>
+<div class="meta">النوع • البلد • التقييم • المواسم</div>
+<p>قصة مختصرة.</p>
 </div>
 </div>
 
