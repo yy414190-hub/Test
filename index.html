@@ -6,8 +6,12 @@
 <title>Anime / أفلام</title>
 <style>
 body{background:#0d0d12;color:#fff;font-family:sans-serif;margin:0;padding:16px}
-h1{text-align:center;color:#d4a017;font-size:32px}
-.social{display:block;border:3px solid #fff;border-radius:6px;padding:16px;margin:16px 0 24px;text-align:center;color:#fff;text-decoration:none;font-size:18px;background:#000}
+h1{text-align:center;color:#d4a017;font-size:32px;margin:8px 0 16px}
+.social-row{display:flex;gap:10px;margin:0 0 14px}
+.soc{flex:1;text-align:center;text-decoration:none;color:#fff;font-weight:bold;padding:12px;border-radius:24px;font-size:15px}
+.fb{background:#1877f2}
+.search{width:100%;box-sizing:border-box;padding:12px 16px;border-radius:24px;border:none;background:#1a1a24;color:#fff;font-size:16px;outline:none;margin-bottom:6px}
+#empty{display:none;text-align:center;color:#999;margin:30px 0}
 .card{display:flex;gap:14px;background:#1a1a24;padding:12px;margin:14px 0;border-radius:10px}
 .poster{width:100px;flex-shrink:0}
 .poster img{width:100%;height:auto;display:block;border-radius:8px}
@@ -24,7 +28,12 @@ h1{text-align:center;color:#d4a017;font-size:32px}
 
 <h1>Anime / افلام</h1>
 
-<a class="social" href="https://www.facebook.com/profile.php?id=61565960784803" target="_blank" rel="noopener">تابعنا على صفحتنا في الفيسبوك 👍</a>
+<div class="social-row">
+<a class="soc fb" href="https://www.facebook.com/profile.php?id=61565960784803" target="_blank" rel="noopener">تابعنا على فيسبوك 👍</a>
+</div>
+
+<input id="search" class="search" type="search" placeholder="🔍 ابحث عن فيلم أو مسلسل...">
+<p id="empty">لا توجد نتائج</p>
 
 <div class="card">
 <div class="poster"><img src="images/mentalist.jpg" alt="The Mentalist"></div>
@@ -53,6 +62,22 @@ h1{text-align:center;color:#d4a017;font-size:32px}
 <p>قصة مختصرة.</p>
 </div>
 </div>
+
+<script>
+const box = document.getElementById('search');
+const cards = document.querySelectorAll('.card');
+const empty = document.getElementById('empty');
+box.addEventListener('input', () => {
+  const q = box.value.trim().toLowerCase();
+  let shown = 0;
+  cards.forEach(c => {
+    const ok = c.textContent.toLowerCase().includes(q);
+    c.style.display = ok ? '' : 'none';
+    if (ok) shown++;
+  });
+  empty.style.display = shown ? 'none' : 'block';
+});
+</script>
 
 </body>
 </html>
