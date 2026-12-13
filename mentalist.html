@@ -7,13 +7,15 @@
 <style>
 body{background:#0d0d12;color:#fff;font-family:sans-serif;margin:0;padding:16px}
 a.back{color:#d4a017;text-decoration:none}
-.info{display:flex;gap:14px;background:#1a1a24;padding:12px;margin:14px 0;border-radius:10px}
-.poster{width:110px;flex-shrink:0}
-.poster img{width:100%;height:auto;display:block;border-radius:8px}
-.details{flex:1;min-width:0}
-.details h1{margin:0 0 10px;font-size:22px;color:#d4a017}
-.details p{margin:0;color:#ccc;line-height:1.9;font-size:14px}
-h3{color:#ddd;margin:20px 0 6px}
+.hero{text-align:center;margin:18px 0}
+.hero img{width:180px;max-width:60%;height:auto;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,.6)}
+.hero h1{color:#d4a017;margin:14px 0 10px;font-size:28px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.chip{background:#1a1a24;color:#ddd;padding:6px 12px;border-radius:16px;font-size:13px}
+h3{color:#ddd;margin:24px 0 8px}
+.row{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid #22222e;font-size:14px}
+.row b{color:#d4a017;min-width:90px}
+.row span{color:#ccc}
 .story{color:#ccc;line-height:1.8;font-size:15px;margin:0}
 .ep{display:flex;justify-content:space-between;align-items:center;background:#1a1a24;padding:14px;margin:10px 0;border-radius:8px}
 .watch{background:#d4a017;color:#000;padding:8px 14px;border-radius:6px;text-decoration:none;font-weight:bold}
@@ -22,13 +24,23 @@ h3{color:#ddd;margin:20px 0 6px}
 <body>
 <a class="back" href="index.html">← الرجوع للرئيسية</a>
 
-<div class="info">
-<div class="poster"><img src="images/mentalist.jpg" alt="The Mentalist"></div>
-<div class="details">
+<div class="hero">
+<img src="images/mentalist.jpg" alt="The Mentalist">
 <h1>The Mentalist</h1>
-<p>النوع : جريمة وغموض<br>الدولة : أمريكا<br>التقييم : ⭐ 8.2<br>عدد الحلقات : 7 مواسم و151 حلقة</p>
+<div class="chips">
+<span class="chip">جريمة وغموض</span>
+<span class="chip">أمريكا</span>
+<span class="chip">⭐ 8.2</span>
 </div>
 </div>
+
+<h3>التفاصيل</h3>
+<div class="row"><b>سنوات العرض</b><span>2008 – 2015</span></div>
+<div class="row"><b>المواسم</b><span>7 مواسم و151 حلقة</span></div>
+<div class="row"><b>مدة الحلقة</b><span>حوالي 43 دقيقة</span></div>
+<div class="row"><b>القناة</b><span>CBS</span></div>
+<div class="row"><b>المنشئ</b><span>Bruno Heller</span></div>
+<div class="row"><b>البطولة</b><span>Simon Baker, Robin Tunney, Tim Kang, Owain Yeoman, Amanda Righetti</span></div>
 
 <h3>القصة</h3>
 <p class="story">باتريك جين وسيط روحي مزيّف سابق، يستعمل ذكاءه وملاحظته لمساعدة الشرطة في حل الجرائم، وهو يطارد القاتل الذي قتل عائلته.</p>
